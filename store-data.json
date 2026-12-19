@@ -17,7 +17,7 @@
     "customPass": "ALI LOVE FF 49229",
     "updatedAt": "2026-12-19T10:17:35.226Z"
   },
-  "updatedAt": "2026-12-19T10:20:50.662Z",
+  "updatedAt": "2026-12-19T10:21:04.035Z",
   "products": [
     {
       "id": 1793261852129,
@@ -85,24 +85,20 @@
       "type": "Streetwear",
       "description": "Everyday luxury and Royal vide Chelsea",
       "theme": [
-        "#ffa200",
-        "#724800",
-        "rgba(255,162,0,0.45)"
+        "#ea580c",
+        "#7c2d12",
+        "rgba(234, 88, 12, 0.45)"
       ],
       "images": [
-        "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793280613541_IMG_1330603f-19.jpg",
-        "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793280616437_IMG_19c72f25-86.jpg",
-        "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793280618900_IMG_f6426cb8-b3.jpg"
+        "images/shoe-orange.png"
       ],
       "colors": [
         {
           "name": "Original Edition",
-          "hex": "#ffa200",
-          "image": "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793280613541_IMG_1330603f-19.jpg",
+          "hex": "#f97316",
+          "image": "images/shoe-orange.png",
           "images": [
-            "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793280613541_IMG_1330603f-19.jpg",
-            "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793280616437_IMG_19c72f25-86.jpg",
-            "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793280618900_IMG_f6426cb8-b3.jpg"
+            "images/shoe-orange.png"
           ]
         }
       ]
