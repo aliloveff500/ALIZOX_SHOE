@@ -17,34 +17,32 @@
     "customPass": "ALI LOVE FF 49229",
     "updatedAt": "2026-12-19T10:17:35.226Z"
   },
-  "updatedAt": "2026-12-19T10:17:35.232Z",
+  "updatedAt": "2026-12-19T10:19:42.747Z",
   "products": [
     {
       "id": 1793261852129,
       "name": "Double buckle anker shows",
       "sub": "Shoes",
       "tag": "New Drop / 05",
-      "price": 8500,
+      "price": 3400,
       "category": "Men",
       "type": "Streetwear",
       "description": "Everyday luxurious and Royal vide",
       "theme": [
-        "#ffffff",
-        "#727272",
-        "rgba(255,255,255,0.45)"
+        "#8a5d30",
+        "#3e2915",
+        "rgba(138,93,48,0.45)"
       ],
       "images": [
-        "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793279336544_6eb13b1b57b5d21.png",
-        "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793279357353_file_0000000010.png"
+        "images/shoe_chelsea.png"
       ],
       "colors": [
         {
           "name": "Original Edition",
-          "hex": "#ffffff",
-          "image": "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793279336544_6eb13b1b57b5d21.png",
+          "hex": "#8a5d30",
+          "image": "images/shoe_chelsea.png",
           "images": [
-            "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793279336544_6eb13b1b57b5d21.png",
-            "https://raw.githubusercontent.com/aliloveff500/ALIZOX_SHOE/main/images/shoe_1793279357353_file_0000000010.png"
+            "images/shoe_chelsea.png"
           ]
         }
       ]
